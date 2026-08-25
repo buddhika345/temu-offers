@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign In / Register</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background webpage -->
+    <div class="page-background">
+
+    
+
+    
+
+    </div>
+
+
+    <!-- Dark overlay -->
+    <div class="overlay" id="overlay">
+
+        <!-- Login Card -->
+        <div class="login-card">
+
+            <!-- Close button -->
+            <button class="close-btn" onclick="closeLogin()" aria-label="Close">
+                &times;
+            </button>
+
+
+            <!-- Heading -->
+            <h2>Sign in / Register</h2>
+
+
+            <!-- Security message -->
+            <div class="secure-message">
+                <span class="lock-icon">🔒</span>
+                <span>All data is safeguarded</span>
+            </div>
+
+
+            <!-- Benefits -->
+            <div class="benefits">
+
+                <div class="benefit">
+
+                    <div class="benefit-icon">
+                        <img src="images/img01.png" alt="Free shipping">
+                    </div>
+
+                    <strong>Free shipping</strong>
+
+                    <span>Special for you</span>
+
+                </div>
+
+
+                <div class="benefit">
+
+                    <div class="benefit-icon">
+                        <img src="images/img02.png" alt="Free shipping">
+                    </div>
+
+                    <strong>Free returns</strong>
+
+                    <span>Up to 90 days</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Login form -->
+            <form id="loginForm">
+
+                <label for="email">
+                    Please enter your email address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="off"
+                    required
+                >
+
+               <div id="passwordSection" class="password-section">
+
+        <label for="password">
+            Password
+        </label>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password: Minimum 8 characters required"
+            minlength="8"
+        >
+
+        <div class="password-quality">
+            <strong>
+                Password quality: <span id="quality">-</span>
+            </strong>
+
+            <p>
+                Don't use a password from another site or
+                something too obvious like your pet's name.
+            </p>
+        </div>
+
+    </div>
+
+
+    <button
+        type="submit"
+        class="continue-btn"
+        id="continueButton">
+
+        Continue
+
+    </button>
+
+</form>
+
+
+            <!-- Trouble signing in -->
+            <button class="trouble-btn" onclick="showMessage()">
+                Trouble signing in?
+            </button>
+
+
+            <!-- Divider -->
+            <div class="divider">
+
+                <span></span>
+
+                <p>Or continue with other ways</p>
+
+                <span></span>
+
+            </div>
+
+
+           <!-- Social login -->
+<div class="social-login">
+
+    <button
+        class="social"
+        type="button"
+        onclick="socialMessage('Google')">
+
+        <img src="images/img03.png" alt="Google">
+
+    </button>
+
+
+    <button
+        class="social"
+        type="button"
+        onclick="socialMessage('Facebook')">
+
+        <img src="images/img04.png" alt="Facebook">
+
+    </button>
+
+
+    <button
+        class="social"
+        type="button"
+        onclick="socialMessage('Apple')">
+
+        <img src="images/img05.png" alt="Apple">
+
+    </button>
+
+</div>
+
+
+            <!-- Terms -->
+            <div class="terms">
+
+                By continuing, you agree to our
+
+                <a href="#" onclick="return false;">
+                    Terms of Use
+                </a>
+
+                and
+
+                <a href="#" onclick="return false;">
+                    Privacy Policy
+                </a>.
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Message box -->
+    <div class="message-box" id="messageBox">
+        <span id="messageText"></span>
+        <button onclick="hideMessage()">OK</button>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

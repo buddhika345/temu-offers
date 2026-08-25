@@ -1,0 +1,559 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Roboto, Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+
+/* =========================
+   BACKGROUND PAGE
+   ========================= */
+
+.page-background {
+    min-height: 100vh;
+    width: 100%;
+
+    background-image: url("images/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+
+/* Dark layer over the background image */
+
+.page-background::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    z-index: 0;
+}
+
+
+/* Keep background content above overlay */
+
+.page-background > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================
+   OVERLAY
+   ========================= */
+
+.overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+
+/* =========================
+   LOGIN CARD
+   ========================= */
+
+.login-card {
+    width: 492px;
+    max-width: calc(100% - 30px);
+
+    background: white;
+
+    padding: 20px 39px 27px;
+
+    border-radius: 0;
+
+    position: relative;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Close button */
+
+.close-btn {
+    position: absolute;
+
+    right: 10px;
+    top: 8px;
+
+    border: none;
+    background: transparent;
+
+    font-size: 31px;
+    font-weight: 300;
+
+    line-height: 1;
+
+    color: #333;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   TITLE
+   ========================= */
+
+.login-card h2 {
+    text-align: center;
+
+    font-size: 20px;
+
+    font-weight: 500;
+
+    margin-top: 0;
+    margin-bottom: 3px;
+
+    color: #111;
+}
+
+
+/* Security message */
+
+.secure-message {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+
+    color: #18a000;
+
+    font-size: 14px;
+
+    margin-bottom: 20px;
+}
+
+.lock-icon {
+    font-size: 13px;
+}
+
+
+/* =========================
+   BENEFITS
+   ========================= */
+
+.benefits {
+    display: flex;
+
+    justify-content: space-around;
+
+    margin-bottom: 27px;
+}
+
+.benefit {
+    width: 45%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+.benefit-icon {
+    width: 45px;
+    height: 45px;
+
+    background: #fff8ef;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+
+    margin-bottom: 7px;
+}
+
+.benefit strong {
+    font-size: 14px;
+
+    margin-bottom: 5px;
+}
+
+.benefit span {
+    font-size: 13px;
+
+    color: #555;
+}
+
+
+/* =========================
+   FORM
+   ========================= */
+
+#loginForm label {
+    display: block;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    margin-bottom: 9px;
+}
+
+#email {
+    width: 100%;
+
+    height: 45px;
+
+    border: 1px solid #999;
+
+    border-radius: 4px;
+
+    padding: 0 12px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: border-color 0.2s;
+}
+
+#email:focus {
+    border-color: #ff7900;
+}
+
+
+/* Continue button */
+
+.continue-btn {
+    width: 100%;
+
+    height: 48px;
+
+    margin-top: 20px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #ff7900;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+.continue-btn:hover {
+    background: #e86d00;
+}
+
+
+/* =========================
+   TROUBLE SIGNING IN
+   ========================= */
+
+.trouble-btn {
+    display: block;
+
+    margin: 15px auto 31px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #777;
+
+    text-decoration: underline;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   DIVIDER
+   ========================= */
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 19px;
+}
+
+.divider span {
+    height: 1px;
+
+    background: #e5e5e5;
+
+    flex: 1;
+}
+
+.divider p {
+    color: #777;
+
+    font-size: 13px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================
+   SOCIAL BUTTONS
+   ========================= */
+
+.social-login {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 24px;
+}
+
+.social {
+    width: 40px;
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    font-weight: 700;
+
+    font-size: 27px;
+}
+
+.google-icon {
+    font-family: Arial, sans-serif;
+
+    color: #4285f4;
+
+    font-size: 28px;
+}
+
+.facebook-icon {
+    background: #1877f2;
+
+    color: white;
+
+    border-radius: 50%;
+
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial;
+}
+
+.apple-icon {
+    color: #000;
+
+    font-size: 31px;
+}
+
+
+/* =========================
+   TERMS
+   ========================= */
+
+.terms {
+    text-align: center;
+
+    font-size: 12px;
+
+    line-height: 20px;
+
+    color: #333;
+}
+
+.terms a {
+    color: #0066cc;
+
+    text-decoration: underline;
+}
+
+
+/* =========================
+   MESSAGE BOX
+   ========================= */
+
+.message-box {
+    position: fixed;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 320px;
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+    z-index: 2000;
+
+    display: none;
+
+    text-align: center;
+}
+
+.message-box span {
+    display: block;
+
+    margin-bottom: 20px;
+
+    font-size: 15px;
+}
+
+.message-box button {
+    border: none;
+
+    background: #ff7900;
+
+    color: white;
+
+    padding: 9px 25px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+.password-section {
+    display: none;
+
+    margin-top: 22px;
+}
+
+.password-section label {
+    display: block;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    margin-bottom: 9px;
+}
+
+.password-section input {
+    width: 100%;
+
+    height: 45px;
+
+    border: 1px solid #999;
+
+    border-radius: 4px;
+
+    padding: 0 14px;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+.password-section input:focus {
+    border-color: #ff7900;
+}
+
+.password-section input::placeholder {
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* Password quality */
+
+.password-quality {
+    border-top: 2px solid #e5e5e5;
+
+    margin-top: 9px;
+    padding-top: 10px;
+
+    margin-bottom: 20px;
+}
+
+.password-quality strong {
+    font-size: 13px;
+}
+
+.password-quality p {
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    line-height: 19px;
+
+    color: #555;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .login-card {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .benefits {
+        gap: 10px;
+    }
+
+    .divider p {
+        font-size: 12px;
+    }
+
+}
